@@ -1,0 +1,5 @@
+{
+  "name": "Drug Discovery and Molecular Generation",
+  "description": "An application to analyze a SMILES string and return a structured analysis of the molecule's properties using AI.",
+  "requestFramePermissions": []
+}
